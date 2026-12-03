@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "socialfaktory",
+  "displayName": "SocialFaktory",
+  "version": "1.0.0",
+  "description": "Run a brand's social media from Claude: write posts in the brand's voice, upload your own media, and schedule and publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads.",
+  "author": {
+    "name": "SocialFaktory",
+    "email": "hello@socialfaktory.com",
+    "url": "https://www.socialfaktory.com"
+  },
+  "homepage": "https://www.socialfaktory.com/docs/mcp#claude-directory",
+  "repository": "https://github.com/socialfaktory/socialfaktory-mcp",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "social-media-scheduler",
+    "social-media-management",
+    "content-scheduling",
+    "content-calendar",
+    "brand-voice",
+    "marketing",
+    "tiktok",
+    "instagram",
+    "youtube",
+    "linkedin",
+    "threads"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.socialfaktory.com/docs/mcp#claude-directory",
+  "supportUrl": "https://www.socialfaktory.com/contact",
+  "privacyPolicyUrl": "https://www.socialfaktory.com/privacy",
+  "termsOfServiceUrl": "https://www.socialfaktory.com/terms"
+}

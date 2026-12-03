@@ -1,6 +1,6 @@
 ---
 name: socialfaktory
-description: Schedule and publish social media posts with the SocialFaktory MCP server: write in a brand's voice, generate short video, and post to TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Pinterest. Use when the user wants to draft, generate, schedule or publish a brand's social content.
+description: "Schedule and publish social media posts with the SocialFaktory MCP server: write in a brand's voice, generate short video, and post to TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. Use when the user wants to draft, generate, schedule or publish a brand's social content."
 ---
 
 # SocialFaktory
@@ -19,7 +19,7 @@ chat.
 
 - Start with `list_brands`. Reading is free.
 - `create_generation` spends the user's credits. Call `quote_generation` first, show the price,
-  and run it only after the user agrees. `generate_text` reserves 3 credits and settles what it
+  and run it only after the user agrees. `generate_text` reserves 4 credits and settles what it
   used; say so before running it.
 - `brand_id` goes inside `workflow` for `quote_generation` and `create_generation`, and at the
   top level for `generate_text` and `get_text_generation`. A token pinned to one brand fills it
@@ -30,6 +30,8 @@ chat.
   published post stays online.
 - Send a fresh `idempotency_key` on every spending or publishing call and reuse it only to
   retry that same call within 24 hours.
+- `list_actors` finds the actor ids a generation casts; `create_upload` with purpose `actor`
+  turns the user's photo into a new one.
 - Poll `get_generation` and `get_upload` every 2 to 5 seconds until they finish. `list_posts`
   shows a sent post go scheduled, then published.
 - A refusal comes back as an error envelope with a reason. Explain it; never retry blindly.
@@ -71,7 +73,7 @@ Publish permission:
 ## What it cannot do
 
 It cannot connect or disconnect a social channel, change the plan or buy credits, or act at all
-once the user revokes it in Settings, API tokens. Cloning a video from a link, and generating
-still images or carousels, are not available through an agent yet.
+once the user revokes it in Settings, API tokens. Generating still images or carousels is not
+available through an agent yet.
 
 Docs: https://www.socialfaktory.com/docs/mcp. Support: hello@socialfaktory.com
