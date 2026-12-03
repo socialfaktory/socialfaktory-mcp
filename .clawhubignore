@@ -2,3 +2,4 @@
 .ruby-lsp/
 .DS_Store
 clawhub/
+plugins/

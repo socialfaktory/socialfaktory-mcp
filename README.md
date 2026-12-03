@@ -2,9 +2,9 @@
 
 <img src="assets/logo-512.png" width="96" alt="SocialFaktory">
 
-The social media MCP server for [SocialFaktory](https://www.socialfaktory.com). Your agent writes posts in a brand's own voice, generates short video, and schedules or publishes them on TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Pinterest.
+The social media MCP server for [SocialFaktory](https://www.socialfaktory.com). Your agent writes posts in a brand's own voice, generates short video, and schedules or publishes them on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads.
 
-SocialFaktory runs a brand's social media from one place, and this connector lets your agent run it with you. It reads the brands, channels and media you already have, writes posts in the brand's own voice, prices and generates short video, takes a file you upload, composes one post per channel, schedules or sends it on TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Pinterest, and reads the metrics back. Reading is free. Generating and publishing need an active SocialFaktory plan. Generating spends the credits in your wallet, and the agent is told to quote first and ask you. Posts are drafts until you send them, and nothing reaches a channel without the publish permission you grant on the consent screen, where you also pin the connection to one brand, cap what it may spend each month and choose when it expires. Cloning a video from a link, and generating still images or carousels, are not available through an agent yet. Connecting a social channel is a browser sign-in and stays in the app.
+SocialFaktory runs a brand's social media from one place, and this connector lets your agent run it with you. It reads the brands, channels and media you already have, writes posts in the brand's own voice, prices and generates short video, takes a file you upload, composes one post per channel, schedules or sends it on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads, and reads the metrics back. Reading is free. Generating and publishing need an active SocialFaktory plan. Generating spends the credits in your wallet, and the agent is told to quote first and ask you. Posts are drafts until you send them, and nothing reaches a channel without the publish permission you grant on the consent screen, where you also pin the connection to one brand, cap what it may spend each month and choose when it expires. Generating still images or carousels is not available through an agent yet. Connecting a social channel is a browser sign-in and stays in the app.
 
 This repository holds the listing files for the hosted server. The server itself runs at `https://www.socialfaktory.com/mcp` and is not open source. You need a SocialFaktory account with at least one brand and a connected social channel: https://www.socialfaktory.com
 
@@ -76,6 +76,14 @@ gemini extensions install https://github.com/socialfaktory/socialfaktory-gemini-
 }
 ```
 
+### Agent skill
+
+```bash
+npx skills add socialfaktory/socialfaktory-mcp
+```
+
+Installs the `socialfaktory` skill, which teaches the agent the order of calls, in Claude Code, Cursor, Codex and the other agents the skills CLI supports. Add the server too, with one of the commands above.
+
 ### Any other client, with a token
 
 ```
@@ -116,7 +124,7 @@ Every tool is also an endpoint under `https://www.socialfaktory.com/v1`, with th
 
 ## What it cannot do
 
-It cannot connect or disconnect a social channel, change your plan or buy credits, read your password or sign in as you, or act at all once you revoke it in Settings, API tokens. Cloning a video from a link, and generating still images or carousels, are not available through an agent yet.
+It cannot connect or disconnect a social channel, change your plan or buy credits, read your password or sign in as you, or act at all once you revoke it in Settings, API tokens. Generating still images or carousels is not available through an agent yet.
 
 ## Files in this repository
 
@@ -124,7 +132,9 @@ It cannot connect or disconnect a social channel, change your plan or buy credit
 - `.cursor-plugin/plugin.json`, `mcp.json`: Cursor plugin manifest and server config
 - `.claude-plugin/plugin.json`, `.mcp.json`: Claude Code plugin manifest and server config
 - `openclaw.plugin.json`, `.clawhubignore`: ClawHub bundle-plugin manifest and publish ignore list
-- `skills/socialfaktory/SKILL.md`: agent skill loaded by the Claude Code and Cursor plugins
+- `skills/socialfaktory/SKILL.md`: agent skill loaded by the Claude Code and Cursor plugins, and installed by `npx skills add socialfaktory/socialfaktory-mcp`
+- `plugins/socialfaktory/`: the plugin for Claude's plugin directory. It points at `https://www.socialfaktory.com/mcp/claude`, the catalog listed in Claude's connector directory, and its skill covers only the tools that catalog serves
+- `agent-plugin/`: plugin manifest and server config in the agent-plugins format
 - `clawhub/socialfaktory/SKILL.md`: OpenClaw skill published on ClawHub, with the OpenClaw connect steps
 - `assets/`: logo, and `icon.png` for the ClawHub catalog
 
