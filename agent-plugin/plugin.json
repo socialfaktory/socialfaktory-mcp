@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "socialfaktory",
+  "version": "1.0.1",
+  "description": "SocialFaktory's social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads.",
+  "author": {
+    "name": "SocialFaktory",
+    "email": "hello@socialfaktory.com",
+    "url": "https://www.socialfaktory.com"
+  },
+  "homepage": "https://www.socialfaktory.com/docs/mcp",
+  "repository": "https://github.com/socialfaktory/socialfaktory-mcp",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "social-media-scheduler",
+    "social-media-automation",
+    "mcp",
+    "content-scheduling",
+    "video-generation",
+    "brand-voice",
+    "marketing"
+  ]
+}
