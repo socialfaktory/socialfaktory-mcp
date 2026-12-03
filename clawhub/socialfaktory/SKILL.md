@@ -125,7 +125,7 @@ Publish permission:
 ## What it cannot do
 
 It cannot connect or disconnect a social channel, change the plan or buy credits, or act at all
-once the user revokes it in Settings, API tokens. Generating still images or carousels is not
-available through an agent yet.
+once the user revokes it in Settings, API tokens. Cloning a video from a link, and generating
+still images or carousels, are not available through an agent yet.
 
 Docs: https://www.socialfaktory.com/docs/mcp. Support: hello@socialfaktory.com
