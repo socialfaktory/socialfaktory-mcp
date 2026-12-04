@@ -4,7 +4,7 @@
 
 The social media MCP server for [SocialFaktory](https://www.socialfaktory.com). Your agent writes posts in a brand's own voice, generates short video, and schedules or publishes them on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads.
 
-SocialFaktory runs a brand's social media from one place, and this connector lets your agent run it with you. It reads the brands, channels and media you already have, writes posts in the brand's own voice, prices and generates short video, takes a file you upload, composes one post per channel, schedules or sends it on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads, and reads the metrics back. Reading is free. Generating and publishing need an active SocialFaktory plan. Generating spends the credits in your wallet, and the agent is told to quote first and ask you. Posts are drafts until you send them, and nothing reaches a channel without the publish permission you grant on the consent screen, where you also pin the connection to one brand, cap what it may spend each month and choose when it expires. Cloning a video from a link, and generating still images or carousels, are not available through an agent yet. Connecting a social channel is a browser sign-in and stays in the app.
+SocialFaktory runs a brand's social media from one place, and this connector lets your agent run it with you. It reads the brands, channels and media you already have, writes posts in the brand's own voice, prices and generates short video, takes a file you upload, composes one post per channel, schedules or sends it on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads, and reads the metrics back. Reading spends no credits. Generating and publishing need an active SocialFaktory plan. Generating spends the credits in your wallet, and the agent is told to quote first and ask you. Posts are drafts until you send them, and nothing reaches a channel without the publish permission you grant on the consent screen, where you also pin the connection to one brand, cap what it may spend each month and choose when it expires. Connecting a social channel is a browser sign-in and stays in the app.
 
 This repository holds the listing files for the hosted server. The server itself runs at `https://www.socialfaktory.com/mcp` and is not open source. You need a SocialFaktory account with at least one brand and a connected social channel: https://www.socialfaktory.com
 
@@ -122,9 +122,9 @@ Mint the token in the app under Settings > API tokens. Pick the scopes (read, ge
 
 Every tool is also an endpoint under `https://www.socialfaktory.com/v1`, with the same personal access token, scopes, credit cap and idempotency. The OpenAPI 3.1 document is at https://www.socialfaktory.com/openapi.json.
 
-## What it cannot do
+## Stays in the app
 
-It cannot connect or disconnect a social channel, change your plan or buy credits, read your password or sign in as you, or act at all once you revoke it in Settings, API tokens. Cloning a video from a link, and generating still images or carousels, are not available through an agent yet.
+Connecting or disconnecting a social channel, changing your plan and buying credits happen in the app. The connector never sees your password or signs in as you, and its access ends the moment you revoke it in Settings, API tokens.
 
 ## Files in this repository
 

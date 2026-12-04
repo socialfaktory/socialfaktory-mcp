@@ -9,7 +9,7 @@ SocialFaktory runs a brand's social media from one place. Through its connector 
 the brands, channels and media library a user already has, write posts in the brand's voice,
 upload the user's own files, compose one post per channel, schedule or send it, and read the
 metrics back. The user needs a SocialFaktory account with at least one brand and a connected
-social channel. Reading is free; writing and publishing need an active SocialFaktory plan.
+social channel. Reading spends no credits; writing and publishing need an active SocialFaktory plan.
 
 If the socialfaktory tools are not available, ask the user to connect SocialFaktory and sign in
 when prompted. The sign-in happens in the user's browser. Never ask the user to paste a password
@@ -17,7 +17,7 @@ or token into the chat.
 
 ## Rules the user expects you to follow
 
-- Start with `list_brands`. Reading is free.
+- Start with `list_brands`. Reading spends no credits.
 - `generate_text` spends the user's credits: it reserves 4 and settles what it used, up to that
   reserve. Say so before running it. Poll `get_text_generation` for the variants it wrote.
 - `brand_id` goes at the top level for `generate_text` and `get_text_generation`. A token pinned
@@ -76,9 +76,9 @@ Publish permission:
 - `send_post`: send one draft to its channel, at its scheduled time or straight away.
 - `delete_post`: delete a post; a scheduled one is withdrawn from its channel first.
 
-## What it cannot do
+## Done in the app
 
-It cannot connect or disconnect a social channel, change the plan or buy credits, or act at all
-once the user revokes it in Settings, API tokens.
+Connecting or disconnecting a social channel, changing the plan and buying credits happen in the
+app: send the user there. Access ends the moment the user revokes it in Settings, API tokens.
 
 Docs: https://www.socialfaktory.com/docs/mcp#claude-directory. Support: hello@socialfaktory.com

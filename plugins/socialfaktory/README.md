@@ -22,7 +22,7 @@ The plugin runs no code on your machine: no hooks, no scripts, no local server. 
 
 You need a SocialFaktory account with at least one brand and a connected social channel: https://www.socialfaktory.com
 
-Reading is free. Writing and publishing posts need an active SocialFaktory plan, and writing a post spends credits from your wallet.
+Reading spends no credits. Writing and publishing posts need an active SocialFaktory plan, and writing a post spends credits from your wallet.
 
 ## Signing in
 
