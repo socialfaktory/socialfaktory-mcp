@@ -28,7 +28,7 @@ SocialFaktory runs a brand's social media from one place. Through its MCP server
 the brands, channels and media a user already has, write posts in the brand's voice, price and
 generate short video, compose one post per channel, schedule or send it, and read the metrics
 back. You need a SocialFaktory account with at least one brand: https://www.socialfaktory.com
-Reading is free; generating and publishing need an active SocialFaktory plan.
+Reading spends no credits; generating and publishing need an active SocialFaktory plan.
 
 ## Connect once
 
@@ -70,7 +70,7 @@ names them.
 
 ## Rules the user expects you to follow
 
-- Start with `list_brands`. Reading is free.
+- Start with `list_brands`. Reading spends no credits.
 - `create_generation` spends the user's credits. Call `quote_generation` first, show the price,
   and run it only after the user agrees. `generate_text` reserves 4 credits and settles what it
   used; say so before running it.
@@ -90,7 +90,7 @@ names them.
 
 ## The 21 tools
 
-Read permission, free:
+Read permission, no credits:
 
 - `list_brands`: the brands this token may act for.
 - `list_channels`: a brand's connected social channels, with the caption and media limits each
@@ -122,10 +122,9 @@ Publish permission:
 - `send_post`: send one draft to its channel, at its scheduled time or straight away.
 - `delete_post`: delete a post; a scheduled one is withdrawn from its channel first.
 
-## What it cannot do
+## Done in the app
 
-It cannot connect or disconnect a social channel, change the plan or buy credits, or act at all
-once the user revokes it in Settings, API tokens. Cloning a video from a link, and generating
-still images or carousels, are not available through an agent yet.
+Connecting or disconnecting a social channel, changing the plan and buying credits happen in the
+app: send the user there. Access ends the moment the user revokes it in Settings, API tokens.
 
 Docs: https://www.socialfaktory.com/docs/mcp. Support: hello@socialfaktory.com
