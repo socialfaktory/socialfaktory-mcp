@@ -1,7 +1,7 @@
 {
   "name": "socialfaktory",
   "version": "1.0.1",
-  "description": "SocialFaktory's social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Pinterest.",
+  "description": "SocialFaktory's social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads.",
   "author": {
     "name": "SocialFaktory"
   },
